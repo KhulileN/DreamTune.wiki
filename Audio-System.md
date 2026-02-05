@@ -12,3 +12,5 @@ Audio playback is handled using **expo-av**.
 - Crossfade between sounds
 - Preset sound profiles
 - Background playback support
+
+![alt](https://github.com/KhulileN/DreamTune/blob/main/state_flow.png)
