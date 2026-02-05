@@ -11,3 +11,5 @@ User Input → UI Components → State Updates → Audio Engine
 
 ## Navigation
 - Screen-based navigation handled inside App.js
+
+![alt](https://github.com/KhulileN/DreamTune/blob/main/architecture_overview.png)
