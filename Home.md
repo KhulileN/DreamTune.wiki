@@ -1,22 +1,15 @@
+🏠 Home
 
-# Project Wiki
+Soundscape App is a cross-platform mobile application built with React Native and Expo, designed to help users create personalized ambient sound environments for relaxation, focus, and sleep.
 
-Welcome to the official documentation for DreamTune.
+This wiki documents:
 
-This wiki provides everything you need to understand, run, and contribute to the project.
+App architecture
 
-## Quick Links
-- [Project Overview](Project-Overview)
-- [Setup & Installation](Setup-&-Installation)
-- [Architecture](Architecture)
-- [Features](Features)
-- [Deployment](Deployment)
+Setup & development
 
-## Tech Stack
-- Frontend: [e.g. Next.js / React]
-- Backend: [e.g. Node.js / API routes]
-- Database: [e.g. Supabase / PostgreSQL]
-- Auth: [e.g. Supabase Auth]
-- Payments: [e.g. Stripe]
+Audio logic
 
----
+UI components
+
+Build & deployment process
